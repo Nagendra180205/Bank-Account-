@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function creationBankAccount(){
+            let balance = 0;
+            return{
+                deposit:function(amount){
+                    if (amount<=0){
+                        console.log("inavalid amount");
+
+
+                    }else{
+                        balance = balance+amount
+                        console.log(`Amount Deposited:${amount},NewBalance:${balance}`);
+
+                    }
+                },
+             withdrawl:function(amount){
+                    if(amount>0&&amount<=balance){
+                        balance = balance-amount
+                        console.log(`Amount withdrawl:${amount},currentBalance:${balance}`);
+                        
+                    }
+                }
+            }
+        }
+        let Nagendra = creationBankAccount()
+
+        Nagendra.deposit(100000)
+        Nagendra.deposit(300000)
+        Nagendra.withdrawl(2000)
+        Nagendra.withdrawl(5000)
+       
+    
+       
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <script>
+        1. global scope 
+    var a = "Likith"
+    function greet(){
+    console.log(a);
+      
+    }
+    greet(),Likith
+    </script> -->
+
+
+    <!-- <script>
+
+
+2..Local scope
+        function greet(){
+            let name ="Danushwari"
+            console.log(name);
+            
+        }
+        greet()
+        console.log(a);
+        
+    </script> -->
+<!-- <script>
+
+    3. block scope           
+    {
+        let name ="Krishna"
+        console.log(name);
+    }
+    console.log(name);
+    
+</script> -->
+<script>
+    let user1 = {
+        name:"Vishal",
+        greet:function(){
+            console.log("This is ${this ,name}");
+        }
+    }
+    let user2 = {
+        name:"siddu",
+        greet:user1.greet
+    }
+    user1.greet()
+    user2.greet()
+</script>
+
+
+</body>
+</html>

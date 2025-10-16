@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- 1.. set Attribute("attribute","",value) -->
+    <!-- <button on click="change()">change</button>
+    <img height="250px" id ="img" src="https://i.pinimg.com/originals/a5/eb/bd/a5ebbdc7a868ff500625fa21792561a2.jpg"alt="">
+    <script>
+        function change(){
+            let image = document.getElementById("image")
+            image.setAttribute("src","https://i.pinimg.com/originals/a5/eb/bd/a5ebbdc7a868ff500625fa21792561a2.jpg")
+            image.style.height="1000px"
+        }
+    </script> -->
+
+    <!-- 2.. get attribute("attribute_name") -->
+
+    <button on click="change()"></button>
+    <img height ="250px" src="https://tse4.mm.bing.net/th/id/OIP.TaI7LPO7PgWFJxC-_8lDkQHaEK?pid=Api&P=0&h=180" allt="" actor="kayadulohar">
+    <script>
+        function change(){
+            let image=document.getElementById("image")
+            let data=image.getAttribute("actor")
+            if (data === "NTR"){
+            image.setAttribute("src","")
+            image.style.height="250px"
+            }
+        }
+    </script>
+
+
+    
+</body>
+</html>

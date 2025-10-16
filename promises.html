@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <script>
+        fetch("https://.github.com/user")
+        .then(x=>x.json())
+        .then(x=>console.log(y))
+        .catch(err=> console.log("Api not found"));
+        
+    </script> -->
+
+
+    <script>
+        async function fetchdata(){
+            try{
+                let response = await fetch("http://api.github.com/user")
+                let data=await response.json()
+                console.log(data);
+                
+            }catch(err){
+                console.log(err);
+                
+            }
+        }
+        fetchdata()
+    </script>
+</body>
+</html>

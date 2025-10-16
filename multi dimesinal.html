@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Tic tac toe game</h1>
+    <script>
+    // let board=[
+    //     ["","",""],
+    //     ["","",""],
+    //     ["","",""]
+    // ]
+    // function printboard(){
+    //     console.log(board[0]);
+    //     console.log(board[1]);
+    //     console.log(board[2]);
+        
+  
+    // console.log(".............................");
+    // }
+    // printboard()
+    // function game(player,row,col){
+    //     if(board[row][col]===""){
+    //     board[row][col]=player
+    // }else{
+    //     alert("already places")
+
+    // }
+    // printboard()
+    // }
+    // game("x",1,2)
+    // game("o",1,1)
+
+
+
+
+    let board=[
+        ["","",""],["","",""],["","",""]
+
+    ]
+    function printboard() {
+        console.log(board[0]);
+        console.log(board[1]);
+        console.log(board[2]);
+
+        console.log("...................");  
+    }
+    printboard()
+    function game(player,row,col){
+        if(board[row][col]===""){
+            board[row][col]=player
+        }else{
+            alert("already placed")
+        }
+
+        printboard()
+    }
+
+    game("x",1,2)
+
+
+    
+
+
+
+    </script>
+    
+</body>
+</html>
